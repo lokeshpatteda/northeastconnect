@@ -16,7 +16,7 @@ import activities, { type ActivityData } from "@/pages/activitiesData";
 import ContinentalHospitalActivity from "./ContinentalHospitalActivity";
 import KIMSHospitalActivity from "./KIMSHospitalActivity";
 import TelanganaGuvLaunchActivity from "./TelanganaGuvLaunchActivity";
-import KIMSAwarenessProgramme from "./KIMSAwarenessProgramme";
+import LoyolaAcademyProgramme from "./LoyolaAcademyProgramme";
 
 const RecentActivity = () => {
     const [current, setCurrent] = useState(0);
@@ -180,8 +180,8 @@ const RecentActivity = () => {
                                 <KIMSHospitalActivity />
                             ) : selectedItem.id === "telangana-guvlaunch" ? (
                                 <TelanganaGuvLaunchActivity />
-                            ) : selectedItem.id === "kims-awareness" ? (
-                                <KIMSAwarenessProgramme />
+                            ) : selectedItem.id === "loyola-academy" ? (
+                                <LoyolaAcademyProgramme />
                             ) : (
                                 // Default Layout for other activities
                                 <div className="space-y-6 h-full flex flex-col justify-center">
